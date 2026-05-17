@@ -1,0 +1,221 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2869
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 .SFNS-Regular_wdth_opsz110000_GRAD_wght12C0000;}
+{\colortbl;\red255\green255\blue255;\red31\green32\blue48;\red179\green181\blue251;\red244\green245\blue247;
+\red76\green14\blue173;}
+{\*\expandedcolortbl;;\cssrgb\c16471\c16863\c24706;\cssrgb\c75294\c76863\c98824;\cssrgb\c96471\c96863\c97647;
+\cssrgb\c37647\c16471\c73333;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 In this video, I will explain how java programs are compiled and executed.\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb4 And also I will explain how Java programs are platform independent, whereas the programs of languages\cb1 \
+\cb4 like C and C++.\cb1 \
+\cb4 they are platform dependent, but Java is platform independent.\cb1 \
+\cb4 So let us learn how Java programs execute.\cb1 \
+\cb4 See already in the demonstration videos I have shown you\cb1 \
+\cb4 We have to write a program file that is\cb1 \
+\cb4 First.java\cb1 \
+\cb4 We have written this program file.\cb1 \
+\cb4 Right.\cb1 \
+\cb4 Then we use 'javac' for compiling our program.\cb1 \
+\cb4 So this file is called as\cb1 \
+\cb4 Source code.\cb1 \
+\cb4 Right.\cb1 \
+\cb4 Source file or source code.\cb1 \
+\cb4 Because here we are writing Java Code.\cb1 \
+\cb4 Compiler will read this source code and confirm that it is error free.\cb1 \
+\cb4 If there are no errors, then it will generate a class file, First.class file.\cb1 \
+\cb4 And this file will not have machine code.\cb1 \
+\cb4 But it will have bytecode.\cb1 \
+\cb4 It will have bytecode.\cb1 \
+\cb4 So Java compiler will convert a source code into bytecode.\cb1 \
+\cb4 So this bytecode is not a executable program.\cb1 \
+\cb4 But this is error free program , it's not having any errors.\cb1 \
+\cb4 Then how Java program can execute, bytecode will not execute.\cb1 \
+\cb4 Then how it will execute , For execution\cb1 \
+\cb4 We call Java that is nothing but we call JVM and we ask JVM to execute this file.\cb1 \
+\cb4 So JVM is Java Virtual Machine.\cb1 \
+\cb4 What does it mean?\cb1 \
+\cb4 Java Virtual Machine.\cb1 \
+\cb4 So ,for just basic understanding\cb1 \
+\cb4 You can think that the laptop or PC that you're using is a machine and within that there is a virtual\cb1 \
+\cb4 virtual machine.\cb1 \
+\cb4 It's not a real machine ,it virtual\cb1 \
+\cb4 This virtual machine will have interpreter or\cb1 \
+\cb4 JIT compiler, it will also have JIT compiler.\cb1 \
+\cb4 This is called as\cb1 \
+\cb4 Just In Time compiler.\cb1 \
+\cb4 So interpreter or JIT compiler , that will convert this bytecode into machine code and get it executed\cb1 \
+\cb4 on the hardware.\cb1 \
+\cb4 This is the hardware.\cb1 \
+\cb4 its not shown in the picture.\cb1 \
+\cb4 It will get it executed on the hardware.\cb1 \
+\cb4 Can JVM directly interact with the hardware?\cb1 \
+\cb4 No, it will interact with hardware via operating system.\cb1 \
+\cb4 Not directly but via operating system, so JVM will talk to operating system and operating system\cb1 \
+\cb4 will help JVM to get its program executed.\cb1 \
+\cb4 OK\cb1 \
+\cb4 So how about other languages?\cb1 \
+\cb4 Let us say this is a C++ program.\cb1 \
+\cb4 C++ program for First.cpp\cb1 \
+\cb4 When you compile we get First.exe\cb1 \
+\cb4 and this is nothing but machine code.\cb1 \
+\cb4 This is a machine code, the CPP program that we have written.\cb1 \
+\cb4 This is the source code.\cb1 \
+\cb4 And when you compile we get machine code, So this machine code can directly execute on the hardware.\cb1 \
+\cb4 Yes.\cb1 \
+\cb4 It doesn't need any conversion.\cb1 \
+\cb4 Yes, it doesn't need any conversion.\cb1 \
+\cb4 But no program will directly execute on the hardware.\cb1 \
+\cb4 Every program runs.\cb1 \
+\cb4 via operating system\cb1 \
+\cb4 Machine code will be executed by via operating system.\cb1 \
+\cb4 Alright, See on Windows or on our laptop or mobile phone whenever we want to run any application\cb1 \
+\cb4 We just touch it or Double-Click it.\cb1 \
+\cb4 So who will own the application and run it?\cb1 \
+\cb4 Operating system will get it executed.\cb1 \
+\cb4 So programs execute via operating system.\cb1 \
+\cb4 So this means this machine code can talk to this operating system.\cb1 \
+\cb4 And operating system will help this machine code to execute.\cb1 \
+\cb4 So I have explained you how Java programs execute where JVM is involved and how other language programs\cb1 \
+\cb4 execute.\cb1 \
+\cb4 Now, let us understand how Java is platform independent?\cb1 \
+\cb4 The.\cb1 \
+\cb4 I'm using the same diagram.\cb1 \
+\cb4 See, this is my program, First.exe. Supposed this is a C++ program.\cb1 \
+\cb4 I have compiled it.\cb1 \
+\cb4 Now when I want to run, I should executed it over the operating system.\cb1 \
+\cb4 Operating system will help this program to run over the hardware.\cb1 \
+\cb4 So this program will talk to operating system.\cb1 \
+\cb4 So how a program can talk to the operating system?.\cb1 \
+\cb4 So, for example, if a program has to print something on the screen, program has to print something\cb1 \
+\cb4 on the screen, let's say hello , program cannot directly print anything on the screen.\cb1 \
+\cb4 It will hand it over to operating system.\cb1 \
+\cb4 Operating system will get it printed on the screen.\cb1 \
+\cb4 Just a simple example I'm giving you . So any program which is executing will not use the resources\cb1 \
+\cb4 directly, but use them via operating system.\cb1 \
+\cb4 So for getting something printed on the screen, it has to ask the operating system to get it printed.\cb1 \
+\cb4 OK.\cb1 \
+\cb4 So how this program interacts with operating system?.\cb1 \
+\cb4 So the way it interacts, it is called as\cb1 \
+\cb4 Listen to this carefully , System call.\cb1 \
+\cb4 These are called as System call.\cb1 \
+\cb4 So a program will make System calls of operating system to get its work done.\cb1 \
+\cb4 Just imagine that you are staying in a seven star hotel.\cb1 \
+\cb4 Right.\cb1 \
+\cb4 And there you are staying in a suit or in a room then\cb1 \
+\cb4 For any service just you have to dial a number or ring a bell.\cb1 \
+\cb4 And the service will be provided to you.\cb1 \
+\cb4 So whatever the options are, numbers that you're calling are nothing but system calls , like you want\cb1 \
+\cb4 room cleaning service you call , make a system call.\cb1 \
+\cb4 You want some food or water.\cb1 \
+\cb4 Then you make a system call, you want laundry,\cb1 \
+\cb4 You make a system call.\cb1 \
+\cb4 So you cannot do anything by yourself.\cb1 \
+\cb4 So it's not your home.\cb1 \
+\cb4 That hotel is not your home.\cb1 \
+\cb4 So you have to make a system call to get your work done.\cb1 \
+\cb4 So same way operating system will have system calls and the program will call system calls and that\cb1 \
+\cb4 will perform operations.\cb1 \
+\cb4 That's it.\cb1 \
+\cb4 So here, coming to Java, this is bytecode.\cb1 \
+\cb4 It cannot directly talk to operating system.\cb1 \
+\cb4 It will talk.\cb1 \
+\cb4 vai JVM\cb1 \
+\cb4 So JVM will interpret the program and execute.\cb1 \
+\cb4 So JVM will talk to operating system, JVM will talk to operating system.\cb1 \
+\cb4 JVM can understand bytecode and it can talk to operating system. Now coming to the next diagram,\cb1 \
+\cb4 See this picture. Here I have Java program. It is the clear picture of how Java is platform independent.\cb1 \
+\cb4 This is our Java program.\cb1 \
+\cb4 When you compile, you get First.class\cb1 \
+\cb4 This is bytecode.\cb1 \
+\cb4 This is bytecode.\cb1 \
+\cb4 Okay.\cb1 \
+\cb4 Intermediate code.\cb1 \
+\cb4 It is not direct machine code..\cb1 \
+\cb4 Code cannot directly interact with the operating system.\cb1 \
+\cb4 It's not a machine code so that it cannot execute it directly.\cb1 \
+\cb4 Right.\cb1 \
+\cb4 via operating system.\cb1 \
+\cb4 It will be executed by JVM.\cb1 \
+\cb4 JVM will talk to operating system.\cb1 \
+\cb4 So can JVM understand byte code\cb1 \
+\cb4 bytecode?\cb1 \
+\cb4 Yes, it can understand bytecode.\cb1 \
+\cb4 And it will get it executed.\cb1 \
+\cb4 Via operating system so what is this operating system?\cb1 \
+\cb4 Windows. Now same byte code\cb1 \
+\cb4 Can it be understood by this JVM running over Linux?\cb1 \
+\cb4 Yes it is possible, then same byte code\cb1 \
+\cb4 Can it be understood by our interpreted by JVM running over Mac operating system?\cb1 \
+\cb4 Yes.\cb1 \
+\cb4 So bytecode is same, it can run on various operating system, provided JVM should be there on that\cb1 \
+\cb4 particular operating system.\cb1 \
+\cb4 JVM should be there.\cb1 \
+\cb4 So who will make system calls to the operating system?\cb1 \
+\cb4 Who will talk to operating system , JVMwill talk.\cb1 \
+\cb4 This JVM will talk to Linux or this JVM talk to Mac.\cb1 \
+\cb4 this JVM will talk to Windows.\cb1 \
+\cb4 All these JVM's are same?\cb1 \
+\cb4 No, they are not same. This JVM understand bytecode and can talk to Windows.\cb1 \
+\cb4 This JVM understands bytecode and can talk to Linux.\cb1 \
+\cb4 This JVM can understand by code and can talk to MacOS.\cb1 \
+\cb4 So this is how Java programs once they are compiled.\cb1 \
+\cb4 Once you compile them, you can run anywhere.\cb1 \
+\cb4 From Java WORA\cb1 \
+\cb4 Write Once Run Anywhere\cb1 \
+\cb4 So Write Once means\cb1 \
+\cb4 write and compile that means ,not just write.\cb1 \
+\cb4 Write and compile, once you write and compile , that you can run anywhere.\cb1 \
+\cb4 What do you require for running on any machine you require?\cb1 \
+\cb4 JVM that is dependent on the machine , bytecode is not dependent, but JVM is dependent on the machine\cb1 \
+\cb4 JVM is dependent\cb1 \
+\cb4 So who makes a Java programs platform\cb1 \
+\cb4 Independent ?, means operating system independent?. who make it , JVM makes it platform independent and\cb1 \
+\cb4 bytecode is common.\cb1 \
+\cb4 So bytecode plus JVM\cb1 \
+\cb4 You can say. They make the Java program's platform independent.\cb1 \
+\cb4 They can run on any platform.\cb1 \
+\cb4 That's it.\cb1 \
+\cb4 I have explained how Java is platform independent. Now let's see one more thing.\cb1 \
+\cb4 Does it mean that if I write a C++ program and compile it over Windows operating system\cb1 \
+\cb4 I cannot run this file on Mac OS.\cb1 \
+\cb4 Yes.\cb1 \
+\cb4 I cannot run it.\cb1 \
+\cb4 But if I compile this Java program on Windows, I can run it on Mac OS.\cb1 \
+\cb4 Yes, I can run it.\cb1 \
+\cb4 So this is possible.\cb1 \
+\cb4 This is not possible.\cb1 \
+\cb4 A program compiled over windows cannot run on Mac, right, over Windows cannot run on Mac, whereas a Java\cb1 \
+\cb4 program compiled over Windows can run on Mac.\cb1 \
+\cb4 And if it is compiled on MacOS , it can run on Windows either way.\cb1 \
+\cb4 But in C C++, it is not possible because if you're compiling for a Windows operating system than a\cb1 \
+\cb4 it is dependent on the Windows operating system because it will have the system calls of Windows\cb1 \
+\cb4 operating system.\cb1 \
+\cb4 If same program, same program, if you compile over Linux, then you get some executable code, executable\cb1 \
+\cb4 file.\cb1 \
+\cb4 Let us say first is the executive file, then this will have the system calls for a Linux . System calls\cb1 \
+\cb4 for Linux.\cb1 \
+\cb4 Now, same file.\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb4 \ul \ulc5 \strokec5 If you run over Windows, it will not run because this is having system calls of Linux when same program\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb4 \ulnone \strokec2 is talking to Windows.\cb1 \
+\cb4 Windows cannot understand it.\cb1 \
+\cb4 That's it.\cb1 \
+\cb4 So I will give the demonstration of this in the next video.\cb1 \
+\cb4 I will get the demonstration.\cb1 \
+\cb4 I will write one program, C++ program, and I will show you if it is compile over windows, it cannot\cb1 \
+\cb4 run in Mac\cb1 \
+\cb4 Now, same Java program I will compile on Windows and I will run it on Mac.\cb1 \
+\cb4 So don't miss the next video.\cb1 \
+\cb4 There I will show you how Java is platform independent.\cb1 \
+\cb4 I will give the demonstration and how C C++ are not platform independent.\cb1 \
+\cb4 So that's all in this video.\cb1 \
+\cb4 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb1 \
+}

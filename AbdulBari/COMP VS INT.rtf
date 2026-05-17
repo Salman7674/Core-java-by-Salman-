@@ -1,0 +1,273 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2869
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 .SFNS-Regular_wdth_opsz110000_GRAD_wght12C0000;}
+{\colortbl;\red255\green255\blue255;\red31\green32\blue48;\red179\green181\blue251;\red244\green245\blue247;
+\red76\green14\blue173;}
+{\*\expandedcolortbl;;\cssrgb\c16471\c16863\c24706;\cssrgb\c75294\c76863\c98824;\cssrgb\c96471\c96863\c97647;
+\cssrgb\c37647\c16471\c73333;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 In this lecture, I will explain you about interpreter and compiler.\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb4 Interpreter and compiler are used for translating our programs into machine code and also getting them\cb1 \
+\cb4 executed.\cb1 \
+\cb4 So they are nothing but translators.\cb1 \
+\cb4 Before for explaining\cb1 \
+\cb4 about interpreter and compiler.\cb1 \
+\cb4 I will take a real life example, which will be more similar to a interpreter and compiler.\cb1 \
+\cb4 Let us talk about example, See in daily life\cb1 \
+\cb4 We see translations is done from one language to another language.\cb1 \
+\cb4 So there are two methods of translation.\cb1 \
+\cb4 For example, if you have a letter or some text in the Hindi language, and this is Hindi language text\cb1 \
+\cb4 and you want to translate this one into English.\cb1 \
+\cb4 There are two methods of translation , two approach for translation.\cb1 \
+\cb4 Now suppose I am translator and you have this Hindi text and you want me to translate in English.\cb1 \
+\cb4 And then I have two choices or two approaches.\cb1 \
+\cb4 Let us see the first one.\cb1 \
+\cb4 What I am doing.\cb1 \
+\cb4 Observe it carefully.\cb1 \
+\cb4 I will read it "iss course mein aapka swagath hai"\cb1 \
+\cb4 Welcome to this course.\cb1 \
+\cb4 See the moment I finish first line, I translated it in English. "Java programming mein maharat haasil karne le liye\cb1 \
+\cb4 aapko adhik se adhik\cb1 \
+\cb4 abhyaas ki avashakta hai " , means " To master in programming in Java,\cb1 \
+\cb4 you have to practice more and more".\cb1 \
+\cb4 So I have translated in English.\cb1 \
+\cb4 That's it.\cb1 \
+\cb4 So this is over.\cb1 \
+\cb4 I have finished translation.\cb1 \
+\cb4 Now let us look at the next one.\cb1 \
+\cb4 You gave me this Hindi text and I am translating it.\cb1 \
+\cb4 See what I am doing.\cb1 \
+\cb4 I have written English translation for this Hindi text.\cb1 \
+\cb4 I'm not reading it out and explaining it to you.\cb1 \
+\cb4 I'm just translating it.\cb1 \
+\cb4 So for a Hindi text, for Hindi text, I'm generating equivalent\cb1 \
+\cb4 English text, right?\cb1 \
+\cb4 I'm generating English text . Here\cb1 \
+\cb4 I have not written anything.\cb1 \
+\cb4 I have not produced anything.\cb1 \
+\cb4 Just I translate sentence by sentence and explained you.\cb1 \
+\cb4 Okay?\cb1 \
+\cb4 There was no need of explanations , so assume that i have explained you.\cb1 \
+\cb4 Line by line.\cb1 \
+\cb4 I just read it and I translated it for you.\cb1 \
+\cb4 But here I am not translating line by line\cb1 \
+\cb4 for you I have translated line by line but I have written a separate file.\cb1 \
+\cb4 Separate file.\cb1 \
+\cb4 This is what the difference between interpreter and compiler.\cb1 \
+\cb4 So now observe the differences.\cb1 \
+\cb4 What I have demonstrated based on that.\cb1 \
+\cb4 Let us see the differences.\cb1 \
+\cb4 See it will read each line\cb1 \
+\cb4 And also it will translate.\cb1 \
+\cb4 Translate.\cb1 \
+\cb4 So it will read a line and then translate it line and\cb1 \
+\cb4 then translate.\cb1 \
+\cb4 But it will just speak out.\cb1 \
+\cb4 The translation part.\cb1 \
+\cb4 But whereas the compiler it will not tell you the translation, but it will prepare you a translation file , a\cb1 \
+\cb4 separate file, separate text.\cb1 \
+\cb4 It will prepare separate text.\cb1 \
+\cb4 This is one difference.\cb1 \
+\cb4 Second thing , If supposed tomorrow you want to again read this,\cb1 \
+\cb4 You don't know Hindi . Again\cb1 \
+\cb4 You want to read it.\cb1 \
+\cb4 Then you have to come to me.\cb1 \
+\cb4 I will again translate and read it out and\cb1 \
+\cb4 give this letter back to you.\cb1 \
+\cb4 But here, in case of compiler, I have translated it.\cb1 \
+\cb4 I have given you English version of it\cb1 \
+\cb4 You don't need me again.\cb1 \
+\cb4 If you want to read it any number of times, you can read the English text and understand what is there\cb1 \
+\cb4 in Hindi text.\cb1 \
+\cb4 So you don't need me again.\cb1 \
+\cb4 You need me only one time.\cb1 \
+\cb4 Whereas interpreter, whenever you want to read this text, you need me every time you will bring that\cb1 \
+\cb4 text to me.\cb1 \
+\cb4 I will read it and translate and just speak out.\cb1 \
+\cb4 I will not write on separate text.\cb1 \
+\cb4 This was the second difference.\cb1 \
+\cb4 Now, observe the third difference.\cb1 \
+\cb4 Suppose there is a spelling mistake here, right?\cb1 \
+\cb4 There is a spelling mistake here.\cb1 \
+\cb4 As an interpreter, I will read the first line and I speak out the translation, next line\cb1 \
+\cb4 I will speak out the translation next.\cb1 \
+\cb4 I will speak out the translation.\cb1 \
+\cb4 And I will stop here because i cannot read it and understand what is it.\cb1 \
+\cb4 So till here I have worked successfully and from the point where there is an error from there\cb1 \
+\cb4 I cannot continue further\cb1 \
+\cb4 But whereas compiler, if there is a spelling mistake or some mistake here, I will not write on the\cb1 \
+\cb4 translated version.\cb1 \
+\cb4 I will say that first you get it corrected and then only I can write down the translation version.\cb1 \
+\cb4 Otherwise, this copy will be wrong.\cb1 \
+\cb4 This will be wrong.\cb1 \
+\cb4 I cannot write anything wrong\cb1 \
+\cb4 contents in the translation part.\cb1 \
+\cb4 You must get this corrected then only I will do this one, right.\cb1 \
+\cb4 That's the next difference.\cb1 \
+\cb4 So I have highlighted few differences, the same differences\cb1 \
+\cb4 you will find them in between compiler and interpreter used in languages.\cb1 \
+\cb4 So let us quickly look at the things that I have\cb1 \
+\cb4 explained you.\cb1 \
+\cb4 See Compiler will generate a separate file.\cb1 \
+\cb4 Interpreter will not generate a separate file.\cb1 \
+\cb4 Interpreter is always required, compiler is required only once, only one time translation is done.\cb1 \
+\cb4 If there is a problem in the texts, interpreter can continue up to that point, whereas compiler cannot\cb1 \
+\cb4 do anything unless until that problem is solved, that error is removed.\cb1 \
+\cb4 That same thing happens in programming languages.\cb1 \
+\cb4 Also, let us look at example.\cb1 \
+\cb4 But many programming languages like C, C++, programming language and the Java script, JavaScript\cb1 \
+\cb4 is a language, right?\cb1 \
+\cb4 So there's a script language.\cb1 \
+\cb4 Now these language\cb1 \
+\cb4 are compiler based. They can never be interpreter languages.\cb1 \
+\cb4 So when a language is a design, it is design either interpreted language or compiler language.\cb1 \
+\cb4 That is the nature of language.\cb1 \
+\cb4 So C, C++ languages are compiler based languages, whereas JavaScript is a interpreted language.\cb1 \
+\cb4 And who's the interpreter for this JavaScript?\cb1 \
+\cb4 Browser is a interpreter, but whereas Java ,it is a hybrid language.\cb1 \
+\cb4 It is compiled as well as interpreted.\cb1 \
+\cb4 So languages by nature are either interpreted or compile or they are hybrid, like Java is hybrid language.\cb1 \
+\cb4 You can say this having both so it is a hybrid language.\cb1 \
+\cb4 Now let us understand.\cb1 \
+\cb4 Interpreter and compiler.\cb1 \
+\cb4 So here I have an example of JavaScript, which is a interpreted language.\cb1 \
+\cb4 Here I have an example of Java, which is hybrid.\cb1 \
+\cb4 So it is compiled as well as interpreted\cb1 \
+\cb4 I am taking the example of Java.\cb1 \
+\cb4 So compiler.\cb1 \
+\cb4 Let us understand how they differ.\cb1 \
+\cb4 Let us first observe what a interpreter will do.\cb1 \
+\cb4 Who is an interpreter for JavaScript? , Browser is the interpreter.\cb1 \
+\cb4 Okay.\cb1 \
+\cb4 Browser as an interpreter.\cb1 \
+\cb4 Now listen, I'm showing you demonstrating how interpreter works.\cb1 \
+\cb4 Declare a variable and initialize 10 to it.\cb1 \
+\cb4 So it will convert into machine code and 'a' variable will be created and\cb1 \
+\cb4 It will be having value 10 at the same moment. Variable 'b' is created.\cb1 \
+\cb4 and the value is assigned ,the machine code is generated for this.\cb1 \
+\cb4 and also execute it.\cb1 \
+\cb4 Then machine code is generated for this an executed.\cb1 \
+\cb4 for every line\cb1 \
+\cb4 machine code is generated and executed.\cb1 \
+\cb4 Script ends here.\cb1 \
+\cb4 If you want to run the script again, then again, conversion into machine code, execution and conversion\cb1 \
+\cb4 and execution conversion, execution, two things happens every time, conversion and execution\cb1 \
+\cb4 every time.\cb1 \
+\cb4 So that for translation into machine code as well as execution is done simultaneously.\cb1 \
+\cb4 In case of interpreters, what about compiler, compiler will read this one\cb1 \
+\cb4 And this one.\cb1 \
+\cb4 And this one.\cb1 \
+\cb4 And once it doesn't find any error, then for each line it will generate the machine code .\cb1 \
+\cb4 In Java\cb1 \
+\cb4 you can say this bytecode.\cb1 \
+\cb4 Let us assume that this is C++.\cb1 \
+\cb4 Okay, so this is machine code.\cb1 \
+\cb4 Okay.\cb1 \
+\cb4 Don't look at the code.\cb1 \
+\cb4 This is cout , assume that cout\cb1 \
+\cb4 So it will generate machine code.\cb1 \
+\cb4 Okay.\cb1 \
+\cb4 So this program will get converted into a machine code. Suppose this is a file.\cb1 \
+\cb4 That is First.cpp\cb1 \
+\cb4 Suppose this is First.cpp and this becomes First.exe\cb1 \
+\cb4 First.exe\cb1 \
+\cb4 Now, how many times translations done?\cb1 \
+\cb4 Only one time. You need compiler only once.\cb1 \
+\cb4 And there is a separate file generated . Here\cb1 \
+\cb4 file is not generated.\cb1 \
+\cb4 Separate file is not generated.\cb1 \
+\cb4 Just might give you the example of Hindi text to English text.\cb1 \
+\cb4 So same thing.\cb1 \
+\cb4 Separate file is not generated.\cb1 \
+\cb4 File is generated ,right. Line by line\cb1 \
+\cb4 translation as well as execution.\cb1 \
+\cb4 So if you ask anybody this a line by line execution, they just say the execution, but line by line\cb1 \
+\cb4 translation as well as execution.\cb1 \
+\cb4 Here also translation is done line by line only, line by line only.\cb1 \
+\cb4 But if there is no error than the entire code is converted into machine code and then execution can\cb1 \
+\cb4 be done as many times as you want without the need of a compiler.\cb1 \
+\cb4 But here always interpreted is required.\cb1 \
+\cb4 Always interpreter is required.\cb1 \
+\cb4 If there is an error here, then up to here it will finish.\cb1 \
+\cb4 Suppose there is a next line and there is some error here and it will not execute , up till here\cb1 \
+\cb4 It will execute.\cb1 \
+\cb4 But here, if there is any error at any line, then program will not compile.\cb1 \
+\cb4 Now conclusion ,\cb1 \
+\cb4 Who is better interpreter or compiler?\cb1 \
+\cb4 That's what we are interested.\cb1 \
+\cb4 Now, see\cb1 \
+\cb4 Interpreter will translate so many times.\cb1 \
+\cb4 If you're run it for 100 times ,hundred time translation is done.\cb1 \
+\cb4 So it's a waste of time.\cb1 \
+\cb4 Compiler translation is done only once.\cb1 \
+\cb4 Oh, this is better.\cb1 \
+\cb4 Then coming through interpreter Whenever you run your program, interpreter will also run, without running\cb1 \
+\cb4 Interpreter your program cannot run.\cb1 \
+\cb4 You always need a interpreter.\cb1 \
+\cb4 You don't need a compiler every time.\cb1 \
+\cb4 So who's slow?\cb1 \
+\cb4 Interpreter is slower than compiler.\cb1 \
+\cb4 So compiler is faster.\cb1 \
+\cb4 Interpreter is slower because it always translates and execute.\cb1 \
+\cb4 And two things will be running ,your program\cb1 \
+\cb4 and interpreter.\cb1 \
+\cb4 But compiler is never executed along with the program.\cb1 \
+\cb4 It translates and that's all ,its job is over.\cb1 \
+\cb4 Now you take care of your program.\cb1 \
+\cb4 You run it as many times as you want.\cb1 \
+\cb4 Then lastly, Which type of languages are easy for developing programs ?. Interpreted languages.\cb1 \
+\cb4 Suppose you have to write 10 lines.\cb1 \
+\cb4 OK.\cb1 \
+\cb4 Now you can write first line and Check it ,its executing perfectly then\cb1 \
+\cb4 Second, third, fourth, fifth.\cb1 \
+\cb4 An out of 10 lines.\cb1 \
+\cb4 If there is a problem in ninth line, right, it will executable here and there is an error here\cb1 \
+\cb4 So up to here you can see its execution.\cb1 \
+\cb4 So it's easy to remove such errors.\cb1 \
+\cb4 Whereas compiler, you write hundred lines, then you may get a hundred errors.\cb1 \
+\cb4 depending on the language.\cb1 \
+\cb4 I'm not just talking about Java, depending on the language, you may get so many errors.\cb1 \
+\cb4 So it's very difficult or confusing to learn about those errors, learn them and remove them.\cb1 \
+\cb4 So learning of compile languages takes time and development also takes time.\cb1 \
+\cb4 Whereas interpreted languages are easy to learn.\cb1 \
+\cb4 Right.\cb1 \
+\cb4 But they are slower.\cb1 \
+\cb4 Compile languages are faster, but they are little difficult to learn.\cb1 \
+\cb4 So that's all.\cb1 \
+\cb4 These are the differences between interpreted languages and compiled languages.\cb1 \
+\cb4 Next ,let us look at how Java works.\cb1 \
+\cb4 whether it is a interpreted language or compiled language.\cb1 \
+\cb4 See Java programs are compiled and it will not generate machine code they generate bytecode.\cb1 \
+\cb4 So this is Compiler then, this bytecode is interpreted by JVM, Java Virtual Machine.\cb1 \
+\cb4 So this is the interpreter of Java.\cb1 \
+\cb4 So whenever you want to run Java program, you have to say Java.\cb1 \
+\cb4 If the program file name is First then class file name is First\cb1 \
+\cb4 then you have to say First, what is this?\cb1 \
+\cb4 This is nothing but interpreter , you are asking JVM that is interpreter to execute the program.\cb1 \
+\cb4 So this interpreter will execute the program.\cb1 \
+\cb4 Your program cannot run independently.\cb1 \
+\cb4 So when you're running your program, JVM is also running.\cb1 \
+\cb4 So two programs are running.\cb1 \
+\cb4 So JVM is slower.\cb1 \
+\cb4 Yes.\cb1 \
+\cb4 Because it is having interpreter.\cb1 \
+\cb4 So the next video, we will learn more about this one.\cb1 \
+\cb4 So that's all Java is a hybrid language.\cb1 \
+\cb4 So it is a compiled as well as interpreted.\cb1 \
+\cb4 Right.\cb1 \
+\cb4 See compiler is generating a separate file.\cb1 \
+\cb4 Interpreter is not generating any file.\cb1 \
+\cb4 It is just converting into machine code and getting executed\cb1 \
+\cb4 So that's all in this video.\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb4 \ul \ulc5 \strokec5 So don't miss.\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb4 \ulnone \strokec2 Next video.\cb1 \
+\cb4 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \cb1 \
+}
